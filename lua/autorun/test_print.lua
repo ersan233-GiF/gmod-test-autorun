@@ -1,0 +1,7 @@
+-- 极简测试: 已禁用 (之前用于验证autorun加载)
+print("=== AUTORUN TEST LOADED (disabled) ===")
+-- hook.Add("HUDPaint", "AUTORUN_TEST", function()
+--     draw.SimpleText("AUTORUN WORKS!", "DermaLarge", ScrW()/2, ScrH()/2, Color(255,0,0,255), TEXT_ALIGN_CENTER)
+--     draw.SimpleText(os.date("%H:%M:%S"), "DefaultSmall", ScrW()/2, ScrH()/2+30, Color(255,255,0,255), TEXT_ALIGN_CENTER)
+-- end)
+print("=== HUD HOOK DISABLED ===")
